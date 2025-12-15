@@ -18,7 +18,7 @@ public class GradesPanel extends JPanel {
     JTextField gradeField = new JTextField(5);
     JButton addGradeBtn = new JButton("Add / Update Grade");
     JButton saveBtn = new JButton("Save Grades");
-    JButton refreshBtn = new JButton("Refresh"); // 🆕
+    JButton refreshBtn = new JButton("Refresh");
 
     addGradeBtn.addActionListener(e -> {
         int row = table.getSelectedRow();
@@ -89,3 +89,4 @@ private void loadGrades() {
         } catch (IOException ignored) {}
     }
 }
+
