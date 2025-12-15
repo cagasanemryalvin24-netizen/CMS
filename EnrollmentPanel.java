@@ -24,7 +24,7 @@ public class EnrollmentPanel extends JPanel {
         JTextField courseCodeField = new JTextField(10);
 
         JButton enrollBtn = new JButton("Enroll Student");
-        JButton deleteBtn = new JButton("Delete Selected");   // 🆕
+        JButton deleteBtn = new JButton("Delete Selected");
         JButton saveBtn = new JButton("Save Enrollment");
 
 
@@ -129,3 +129,4 @@ enrollBtn.addActionListener(e -> {
     }
 
 }
+
