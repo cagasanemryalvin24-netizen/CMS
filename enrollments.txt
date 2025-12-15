@@ -1,0 +1,6 @@
+Emry Cagasan,IT212,Fundamentals of Database Systems
+Lougene Valencia,IT212,Fundamentals of Database Systems
+Lorraine Lagura,IT212,Fundamentals of Database Systems
+Emry Cagasan,IT213,Platform Technologies
+Lougene Valencia,IT213,Platform Technologies
+Lorraine Lagura,IT213,Platform Technologies

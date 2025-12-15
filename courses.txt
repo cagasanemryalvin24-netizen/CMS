@@ -1,0 +1,4 @@
+IT214,Object Oriented Programming,Ms. Charlane Vallar
+IT211,Intro to Human Computer Interaction,Mr. Arnel Edo
+IT212,Fundamentals of Database Systems,Ms. Leia Ranuco
+IT213,Platform Technologies,Mr. Harvey Manaran
